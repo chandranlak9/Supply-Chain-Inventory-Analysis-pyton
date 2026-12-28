@@ -1,0 +1,2 @@
+# Supply-Chain-Inventory-Analysis-pyton
+Inventory performance analysisSupplier performance insightsDelivery delay analysisStock shortage identificationProduct-wise demand analysisWarehouse performance analysisInventory cost analysisStock management recommendations
